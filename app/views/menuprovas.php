@@ -1,274 +1,320 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<!DOCTYPE html>
-<html lang="pt-br">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simulado - SimulaEtec</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semestres - SimulaEtec</title>
+  <link rel="icon" href="<?= HOME_ASSETS ?>imgs/LogoOrca.svg" type="image/svg+xml">
+  <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Pré-carrega o CSS principal -->
-    <link rel="preload" href="css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="css/style.css"></noscript>
-    
-    <!-- CSS Crítico (estilos essenciais que devem aparecer imediatamente) -->
-    <style>
-        @font-face {
-            font-family: 'orbital';
-            src: url('<?= HOME_ASSETS ?>fonts/Orbitron-VariableFont_wght.ttf') format('truetype');
-            font-weight: normal;
-            font-style: normal;
-        }
+  <style>
+    @font-face {
+      font-family: 'Poppins';
+      src: url('<?= HOME_ASSETS ?>fonts/Poppins.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
 
-        /* Estilos de fallback enquanto o CSS carrega */
-        body {
-            opacity: 0;
-            visibility: hidden;
-            font-family: 'orbital', sans-serif;
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            background-color: #560F20;
-            color: #ECD8E0;
-            transition: opacity 0.3s ease, visibility 0s 0.3s;
-        }
-        
-        .css-loaded body {
-            opacity: 1;
-            visibility: visible;
-        }
+    body {
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9fafb;
+    }
 
-        /* Estilos críticos para elementos acima do fold */
-        .header-top {
-            background-color: #791127;
-            width: 100%;
-            height: 65px;
-            position: fixed;
-            top: 0;
-            z-index: 15;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+    .css-loaded body {
+      opacity: 1;
+    }
 
-        .error-msg {
-            color: #d9534f;
-            text-align: center;
-            margin-top: 10px;
-            font-weight: bold;
-        }
-    </style>
-    
-    <!-- Script para gerenciar a transição -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Adiciona classe quando o CSS estiver carregado
-            setTimeout(function() {
-                document.documentElement.classList.add('css-loaded');
-            }, 100);
-            
-            // Fallback caso o CSS não carregue em 1 segundo
-            setTimeout(function() {
-                if (!document.documentElement.classList.contains('css-loaded')) {
-                    document.documentElement.classList.add('css-loaded');
-                }
-            }, 1000);
-        });
-    </script>
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -250px;
+      width: 240px;
+      height: 100vh;
+      background: white;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      transition: left 0.3s ease;
+      z-index: 4000;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1rem 0;
+    }
+
+    .sidebar.show {
+      left: 0;
+    }
+
+    .nav-item {
+      display: block;
+      padding: 12px 20px;
+      color: #333;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .nav-item:hover, .nav-item.active {
+      background-color: #e9e9ff;
+      color: #5f58e7;
+    }
+
+    .login-container {
+      border-top: 1px solid #e5e7eb;
+      padding-top: 1rem;
+    }
+  </style>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(() => document.documentElement.classList.add('css-loaded'), 150);
+    });
+  </script>
 </head>
 
-<body onload="document.body.classList.add('loaded')">
+<body>
 
-    <div class="header-top">
-        <div class="header-content">
-                <img src="<?= HOME_ASSETS ?>imgs/logo2.png" class="logo2">
-            </div>
-            <div class="header-content">
-            <a href="<?= BASE_URL ?>?page=home" class="category-link">
-                <img src="<?= MENUPROVAS_ASSETS ?>imgs/header.png" alt="Logo Simulado" class="logo">
-            </a>
-        </div>
+  <!-- Botão do menu -->
+  <button id="btnSidebarToggle" aria-label="Abrir menu" class="ml-5 mt-2 relative z-[4100] bg-transparent">
+    <svg width="25" height="60" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="cursor:pointer;">
+      <rect y="4" width="24" height="2" fill="#5f58e7" rx="1" ry="1" />
+      <rect y="11" width="24" height="2" fill="#5f58e7" rx="1" ry="1" />
+      <rect y="18" width="24" height="2" fill="#5f58e7" rx="1" ry="1" />
+    </svg>
+  </button>
 
-     
-            <span class="texto-simulado">SIMULADO DE PROVA</span>
-        
-
-        <div class="categories-container">
-            <nav class="categories-nav">
-                <ul class="categories-list">
-                    <li class="category-item">
-                        <a href="<?= BASE_URL ?>?page=home" class="category-link">voltar</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="nav-section"><br><br>
+      <a href="home.php" class="nav-item active">Home</a>
+      <a href="#" class="nav-item">Guia de Estudos</a>
+      <!-- <a href="perfil.php" class="nav-item">Perfil</a> -->
     </div>
+      <!-- <a href="perfil.php" class="nav-item">Perfil</a> -->
+      <a href="<?= BASE_URL ?>?page=perfil" class="nav-item">Perfil - Estatísticas</a>
 
+    </div> 
+  </aside>
 
-    <main class="main-content">
+  <!-- Ícone de voltar -->
+  <!-- <a href="javascript:void(0);" onclick="history.back()" class="inline-block ml-4 mt-4">
+    <svg width="40" height="40" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-label="Voltar para a página anterior" role="img">
+      <path d="M15 18l-6-6 6-6" stroke="#5f58e7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a> -->
 
+  <!-- CONTEÚDO -->
+  <div class="mb-24 sm:mb-32">
+    <div class="mx-auto max-w-7xl px-6 lg:px-8 pt-6">
+      <div class="mx-auto max-w-2xl lg:text-center">
+        <h2 class="text-base font-semibold text-indigo-600">SIMULAETEC - LOGADO</h2>
+        <p class="mt-2 text-4xl font-semibold tracking-tight text-gray-900">Escolha o semestre e a prova que deseja iniciar.</p>
+        <p class="mt-6 text-lg text-gray-700">O simulado do Vestibulinho ajuda você a praticar com foco, identificar pontos fracos e ganhar confiança.</p>
+      </div>
 
+      <main class="main-content flex flex-wrap gap-4 justify-center mt-10">
 
-        <div class="prova-list">
-            <h2 class="texto-modal">Selecione uma Prova</h2>
-            <div class="links-container">
+<!-- ITEM 2025 -->
+<div class="flex items-center bg-white rounded-lg shadow-md w-80 mb-4 relative" style="height: 4.25rem;">
+  <!-- Área clicável principal -->
+  <a href="<?= BASE_URL ?>?page=prova1" class="flex items-center flex-1 no-underline">
+    <div class="bg-[#7541FA] flex items-center justify-center w-12 h-12 text-white font-bold text-lg rounded mr-4 ml-2">
+      <img src="<?= BLOQMENUPROVAS_ASSETS ?>/imgs/Today.svg" class="w-10 h-10 invert">
+    </div>
+    <div class="px-4 py-2 text-left">
+      <p class="text-gray-900 font-semibold">2025</p>
+      <p class="text-gray-500 text-sm">1º Semestre</p>
+    </div>
+  </a>
 
-                <a href="<?= BASE_URL ?>?page=prova1" class="category-link">1º semestre/2025</a>
-                <a href="<?= BASE_URL ?>?page=prova2" class="category-link">2º semestre/2024</a>
-                <a href="<?= BASE_URL ?>?page=prova3" class="category-link">1º semestre/2024</a>
-                <a href="<?= BASE_URL ?>?page=prova4" class="category-link">2º semestre/2023</a>
-                <a href="<?= BASE_URL ?>?page=prova5" class="category-link">1º semestre/2023</a>
-                <a href="<?= BASE_URL ?>?page=prova6" class="category-link">2º semestre/2022</a>
-                <a href="<?= BASE_URL ?>?page=prova7" class="category-link">1º semestre/2022</a>
-                <a href="<?= BASE_URL ?>?page=prova8" class="category-link">2º semestre/2021</a>
-                <a href="<?= BASE_URL ?>?page=prova9" class="category-link">1º semestre/2021</a>
-                <a href="<?= BASE_URL ?>?page=prova10" class="category-link">2º semestre/2020</a>
+  <!-- Botão de menu separado -->
+  <div class="relative px-2">
+    <button class="menuBtn text-black hover:text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6h.01M12 12h.01M12 18h.01" />
+      </svg>
+    </button>
 
-            </div>
-        </div>
-
-
-
-
-
-    </main>
-
-
-
-
-    <footer class="footer animate-onload">
-        <p>SimulaEtec © <?= date('Y') ?></p>
-    </footer>
-
- <script>
-  // ========== CONFIGURAÇÃO DOS TEMAS ==========
-  const ASSETS_BY_PAGE = {
-    'home': "<?= HOME_ASSETS ?>",
-    'cadastro': "<?= CADASTRO_ASSETS ?>", 
-    'menuprovas': "<?= MENUPROVAS_ASSETS ?>", 
-    'prova1': "<?= PROVA1_ASSETS ?>",
-    'prova2': "<?= PROVA2_ASSETS ?>", 
-    'prova3': "<?= PROVA3_ASSETS ?>",
-    'default': "<?= ASSETS_URL ?>"
-  };
-  
-  const temas = {
-    "default": "style.css",
-    "dark": "darkstyle.css",
-    "light": "lightstyle.css"
-  };
-  
-  const temaOrder = ["default", "dark", "light"];
-  let currentTemaIndex = 0;
-
-  // ========== FUNÇÕES DOS TEMAS ==========
-  function detectCurrentPage() {
-    const urlParams = new URLSearchParams(window.location.search);
-    const pageParam = urlParams.get('page') || 'home';
-    return pageParam in ASSETS_BY_PAGE ? pageParam : 'default';
-  }
-
-  function getSavedTheme() {
-    return localStorage.getItem('siteTheme') || 'default';
-  }
-
-  function applyTheme(themeName) {
-    const currentPage = detectCurrentPage();
-    const assetsPath = ASSETS_BY_PAGE[currentPage];
-    const themeFile = temas[themeName];
-    const fullPath = `${assetsPath}css/${themeFile}`;
-    
-    let styleElement = document.getElementById('tema-estilo');
-    if (!styleElement) {
-      styleElement = document.createElement('link');
-      styleElement.id = 'tema-estilo';
-      styleElement.rel = 'stylesheet';
-      document.head.appendChild(styleElement);
-    }
-    
-    if (styleElement.href !== fullPath) {
-      styleElement.onload = () => {
-        // Dispara evento após o CSS carregar
-        document.dispatchEvent(new CustomEvent('themeChanged'));
-      };
-      styleElement.href = fullPath;
-    }
-    
-    localStorage.setItem('siteTheme', themeName);
-    currentTemaIndex = temaOrder.indexOf(themeName);
-  }
-
-  function trocarEstilo() {
-    if (detectCurrentPage() === 'home') {
-      currentTemaIndex = (currentTemaIndex + 1) % temaOrder.length;
-      const nextTheme = temaOrder[currentTemaIndex];
-      applyTheme(nextTheme);
-      
-      if (typeof BroadcastChannel !== 'undefined') {
-        const channel = new BroadcastChannel('theme_channel');
-        channel.postMessage({ type: 'themeChanged', theme: nextTheme });
-      }
-    }
-  }
+    <div class="dropdownMenu hidden absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20251468190/Gabarito.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Gabarito</button>
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20251468190/Prova.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Prova</button>
+    </div>
+  </div>
+</div>
 
 
 
-  
-  // ========== INICIALIZAÇÃO ==========
-  document.addEventListener("DOMContentLoaded", function() {
-    // 1. Aplica o tema primeiro (síncrono)
-    applyTheme(getSavedTheme());
+<!-- ITEM 2024 -->
+<div class="flex items-center bg-white rounded-lg shadow-md w-80 mb-4 relative" style="height: 4.25rem;">
+  <!-- Área clicável principal -->
+  <a href="<?= BASE_URL ?>?page=prova1" class="flex items-center flex-1 no-underline">
+    <div class="bg-[#e60076] flex items-center justify-center w-12 h-12 text-white font-bold text-lg rounded mr-4 ml-2">
+      <img src="<?= BLOQMENUPROVAS_ASSETS ?>/imgs/Today.svg" class="w-10 h-10 invert">
+    </div>
+    <div class="px-4 py-2 text-left">
+      <p class="text-gray-900 font-semibold">2024</p>
+      <p class="text-gray-500 text-sm">1º Semestre</p>
+    </div>
+  </a>
 
-    // 2. Configura os outros efeitos após pequeno delay
-    setTimeout(() => {
-      setupScrollReveal();
-      setupLoginBox();
-    }, 50);
+  <!-- Botão de menu separado -->
+  <div class="relative px-2">
+    <button class="menuBtn text-black hover:text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6h.01M12 12h.01M12 18h.01" />
+      </svg>
+    </button>
 
-    // Sincronização entre abas
-    if (typeof BroadcastChannel !== 'undefined') {
-      const channel = new BroadcastChannel('theme_channel');
-      channel.addEventListener('message', (event) => {
-        if (event.data.type === 'themeChanged') {
-          applyTheme(event.data.theme);
-        }
+    <div class="dropdownMenu hidden absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20242918930/Gabarito-retificado.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Gabarito</button>
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20242918930/Prova.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Prova</button>
+    </div>
+  </div>
+</div>
+
+<!-- ITEM 2023 -->
+<div class="flex items-center bg-white rounded-lg shadow-md w-80 mb-4 relative" style="height: 4.25rem;">
+  <!-- Área clicável principal -->
+  <a href="<?= BASE_URL ?>?page=prova1" class="flex items-center flex-1 no-underline">
+    <div class="bg-[#f0b100] flex items-center justify-center w-12 h-12 text-white font-bold text-lg rounded mr-4 ml-2">
+      <img src="<?= BLOQMENUPROVAS_ASSETS ?>/imgs/Today.svg" class="w-10 h-10 invert">
+    </div>
+    <div class="px-4 py-2 text-left">
+      <p class="text-gray-900 font-semibold">2023</p>
+      <p class="text-gray-500 text-sm">2º Semestre</p>
+    </div>
+  </a>
+
+  <!-- Botão de menu separado -->
+  <div class="relative px-2">
+    <button class="menuBtn text-black hover:text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6h.01M12 12h.01M12 18h.01" />
+      </svg>
+    </button>
+
+    <div class="dropdownMenu hidden absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202323718/Gabarito.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Gabarito</button>
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202323718/Prova.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Prova</button>
+    </div>
+  </div>
+</div>
+
+<!-- ITEM 2022 -->
+<div class="flex items-center bg-white rounded-lg shadow-md w-80 mb-4 relative" style="height: 4.25rem;">
+  <!-- Área clicável principal -->
+  <a href="<?= BASE_URL ?>?page=prova1" class="flex items-center flex-1 no-underline">
+    <div class="bg-[#F9705E] flex items-center justify-center w-12 h-12 text-white font-bold text-lg rounded mr-4 ml-2">
+      <img src="<?= BLOQMENUPROVAS_ASSETS ?>/imgs/Today.svg" class="w-10 h-10 invert">
+    </div>
+    <div class="px-4 py-2 text-left">
+      <p class="text-gray-900 font-semibold">2022</p>
+      <p class="text-gray-500 text-sm">2º Semestre</p>
+    </div>
+  </a>
+
+  <!-- Botão de menu separado -->
+  <div class="relative px-2">
+    <button class="menuBtn text-black hover:text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6h.01M12 12h.01M12 18h.01" />
+      </svg>
+    </button>
+
+    <div class="dropdownMenu hidden absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/2022027483/Gabarito.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Gabarito</button>
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/2022027483/Prova.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Prova</button>
+    </div>
+  </div>
+</div>
+
+<!-- ITEM 2021 -->
+<div class="flex items-center bg-white rounded-lg shadow-md w-80 mb-4 relative" style="height: 4.25rem;">
+  <!-- Área clicável principal -->
+  <a href="<?= BASE_URL ?>?page=prova1" class="flex items-center flex-1 no-underline">
+    <div class="bg-[#2898ee] flex items-center justify-center w-12 h-12 text-white font-bold text-lg rounded mr-4 ml-2">
+      <img src="<?= BLOQMENUPROVAS_ASSETS ?>/imgs/Today.svg" class="w-10 h-10 invert">
+    </div>
+    <div class="px-4 py-2 text-left">
+      <p class="text-gray-900 font-semibold">2020</p>
+      <p class="text-gray-500 text-sm">1º Semestre</p>
+    </div>
+  </a>
+
+  <!-- Botão de menu separado -->
+  <div class="relative px-2">
+    <button class="menuBtn text-black hover:text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6h.01M12 12h.01M12 18h.01" />
+      </svg>
+    </button>
+
+    <div class="dropdownMenu hidden absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202017430/Gabarito_1modulo-retificado.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Gabarito</button>
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202017430/Prova_1modulo.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Prova</button>
+    </div>
+  </div>
+</div>
+
+<!-- ITEM 2020 -->
+<div class="flex items-center bg-white rounded-lg shadow-md w-80 mb-4 relative" style="height: 4.25rem;">
+  <!-- Área clicável principal -->
+  <a href="<?= BASE_URL ?>?page=prova1" class="flex items-center flex-1 no-underline">
+    <div class="bg-[#7178df] flex items-center justify-center w-12 h-12 text-white font-bold text-lg rounded mr-4 ml-2">
+      <img src="<?= BLOQMENUPROVAS_ASSETS ?>/imgs/Today.svg" class="w-10 h-10 invert">
+    </div>
+    <div class="px-4 py-2 text-left">
+      <p class="text-gray-900 font-semibold">2019</p>
+      <p class="text-gray-500 text-sm">2º Semestre</p>
+    </div>
+  </a>
+
+  <!-- Botão de menu separado -->
+  <div class="relative px-2">
+    <button class="menuBtn text-black hover:text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6h.01M12 12h.01M12 18h.01" />
+      </svg>
+    </button>
+
+    <div class="dropdownMenu hidden absolute right-0 mt-2 w-40 bg-white border border-gray-200 rounded-lg shadow-lg z-10">
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/201927134/Gabarito_1modulo.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Gabarito</button>
+      <button onclick="window.location.href='https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/201927134/Prova_1modulo.pdf'" class="w-full text-left px-4 py-2 text-gray-700 hover:bg-gray-100">Ver Prova</button>
+    </div>
+  </div>
+</div>
+
+    </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Dropdown de cada item
+    document.querySelectorAll('.menuBtn').forEach(button => {
+      button.addEventListener('click', e => {
+        e.stopPropagation();
+        const dropdown = button.nextElementSibling;
+        document.querySelectorAll('.dropdownMenu').forEach(menu => {
+          if (menu !== dropdown) menu.classList.add('hidden');
+        });
+        dropdown.classList.toggle('hidden');
       });
-    }
+    });
 
-    window.addEventListener('storage', function(event) {
-      if (event.key === 'siteTheme') {
-        applyTheme(event.newValue);
+    // Fecha dropdowns ao clicar fora
+    window.addEventListener('click', e => {
+      if (![...document.querySelectorAll('.dropdownMenu, .menuBtn')].some(el => el.contains(e.target))) {
+        document.querySelectorAll('.dropdownMenu').forEach(menu => menu.classList.add('hidden'));
       }
     });
-  });
 
-  // Evento para quando o tema terminar de carregar
-  document.addEventListener('themeChanged', () => {
-    if (typeof setupScrollReveal === 'function') {
-      setupScrollReveal();
-    }
-  });
-</script>
-
-
-
-    <script>
-        // Configurações globais para o php com verificação
-        window.SIMULAETEC_CONFIG = {
-            ASSETS_URL: '<?= defined('ASSETS_URL') ? ASSETS_URL : '/public/assets/' ?>',
-            PROVA_ASSETS: '<?= defined('PROVA_ASSETS') ? MENUPROVAS_ASSETS : '/public/assets/prova/' ?>',
-            BASE_URL: '<?= defined('BASE_URL') ? BASE_URL : '/' ?>'
-        };
-
-
-        // teste Debug inicial
-        console.log('Configurações:', window.SIMULAETEC_CONFIG);
-    </script>
-
-   
+    // Sidebar toggle
+    document.getElementById('btnSidebarToggle').addEventListener('click', () => {
+      document.querySelector('.sidebar').classList.toggle('show');
+    });
+  </script>
 </body>
-
 </html>

@@ -1,0 +1,6954 @@
+=== 2025-10-26 22:54:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:54:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:54:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:54:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:54:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:54:46 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - 4c803592511d569cf589032e4811ec96.jpg
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: C:\Users\User\Desktop\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/jpeg, Tamanho: 29607
+Salvando como: C:\Users\User\Desktop\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761519286.jpg
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761519286.jpg
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-26 22:56:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:56:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:56:33 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - mao.jpg
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: C:\Users\User\Desktop\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/jpeg, Tamanho: 27988
+Salvando como: C:\Users\User\Desktop\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761519393.jpg
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761519393.jpg
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-26 22:56:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:56:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:56:46 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:56:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 22:56:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 23:53:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-26 23:53:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:37 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:05:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:10:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:11:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:11:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:11:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:11:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:11:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:11:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:13:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:13:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:13:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:13:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:14:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:14:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:14:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:14:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:14:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:12 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:39:33 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de Tela (13).png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 37367
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761525575.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761525575.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:39:48 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de Tela (13).png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 37367
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761525588.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761525588.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:40:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:27 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:37 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761525637.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761525637.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:40:43 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761525650.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761525650.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:40:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:40:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:03 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:04 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:04 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:04 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:04 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:11 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 4
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_4_1761525674.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_4_1761525674.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:41:14 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 4
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_4_1761525674.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_4_1761525674.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:41:29 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:55 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:41:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:42:04 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 5
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_5_1761525726.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_5_1761525726.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:42:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:42:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:44:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:44:35 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:44:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:44:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:44:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:44:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:45:58 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:45:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:45:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:45:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:45:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:08 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1761525969.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1761525969.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 00:46:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:26 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:46 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:46:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:54 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:47:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:22 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:48:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:57:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:57:58 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:57:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:57:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:16 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:58:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:19 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:35 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 00:59:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:01:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:01:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:01:46 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:01:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:01:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:02:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:02:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:02:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:05:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:05:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:06:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:07:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:41 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:08:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:05 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de Tela (13).png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 37367
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761527345.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761527345.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 01:09:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:37 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:55 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:09:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:10:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:10:04 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:10:09 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761527409.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761527409.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 01:10:29 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761527429.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761527429.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-27 01:10:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-27 01:10:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:35:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:30 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:48 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:39:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:14 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:24 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:26 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:41:43 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 4
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_4_1761612104.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_4_1761612104.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-28 00:41:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 4
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:09 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:11 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:20 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 5
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_5_1761612141.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_5_1761612141.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-28 00:42:31 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 5
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_5_1761612160.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_5_1761612160.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-28 00:42:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:42:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 5
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:06 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:17 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:20 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:43:30 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - icon.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1761612211.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1761612211.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-28 00:43:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:44:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:44:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:44:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:44:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:47:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:53 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:48:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:49:11 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:49:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:49:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:49:41 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de tela 2025-01-16 154518.png
+SESSION user_id: 2
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 263305
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_2_1761691783.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_2_1761691783.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-28 22:50:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:50:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:50:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:50:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:50:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:51:08 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:51:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:51:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:51:33 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:51:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:51:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:52:26 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:52:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:52:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:53:04 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de tela 2025-01-16 154518.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 263305
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1761691984.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1761691984.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-28 22:53:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:53:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:53:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:54:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:54:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:54:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:54:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:55:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 22:55:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:10:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:17:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:17:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:17:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:17:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:17:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:17:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:19:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:19:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:19:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:19:53 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:19:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:06 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:46 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:20:49 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:21:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:05 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:09 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:22:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:09 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:28 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:23:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:24:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 23:24:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:21:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:22:23 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:22:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:22:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:23:01 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_2_1761527429.png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761697381.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761697381.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-29 00:24:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:24:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:06 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:52 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:25:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:26:03 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_2_1761527409.png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761697566.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761697566.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-29 00:26:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:26:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:26:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:32:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 00:32:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:16:16 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:16:43 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de tela 2025-10-28 214703.png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 214431
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761700603.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761700603.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-29 01:16:45 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - Captura de tela 2025-10-28 214703.png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 214431
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761700613.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761700613.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-29 01:16:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:17:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:17:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:18:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:18:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:21:01 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:21:09 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:21:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:21:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 01:22:18 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761697566.png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761700938.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761700938.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-29 01:22:19 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761697566.png
+SESSION user_id: 1
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: D:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_1_1761700951.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_1_1761700951.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-10-29 01:22:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:49:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:49:10 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:49:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:49:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-28 00:49:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:42:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:42:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:42:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:42:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:42:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:43:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:43:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:43:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:43:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:05 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:44:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:08 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:28 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:35 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:46:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:46:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:46:37 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:46:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:46:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:53:49 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:56:54 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:57:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:57:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:30:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:30:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:30:58 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:30:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:31:04 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:31:06 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:31:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:31:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:31:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 23:31:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:03 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:05 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:07 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:24:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:19 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:22 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:22 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:22 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 00:33:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:02:39 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:02:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:02:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:02:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:05:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:05:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:05:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:15:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:15:09 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:15:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:15:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:15:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:16:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:16:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:16:19 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:16:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:16:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:17:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:17:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:19:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:19:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:19:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:20:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 01:20:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 22:51:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 22:53:56 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 22:53:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 22:53:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 22:54:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 22:58:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:00:04 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:23:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:25:39 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:27:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:28:40 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:33:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:36:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:37:53 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:44:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:46:08 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-30 23:59:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:01:00 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:03:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:05:14 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:10:02 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:12:10 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:12:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:18:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:20:03 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:24:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:26:07 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:37:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:37:15 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:37:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:37:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:37:22 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:38:45 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:38:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:39:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:39:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:39:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:42:06 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:42:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:42:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:53:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:54:10 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:54:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:54:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:54:22 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:56:14 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:56:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:56:28 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 00:56:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:00:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:00:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:05:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:05:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:05:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:05:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:05:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:05:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:06:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:06:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:27 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-31 01:07:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:51:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:51:48 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:51:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:51:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:52:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:07 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:28 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 21:53:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:12:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:14:22 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:14:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:14:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:14:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:16:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:32 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:54 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:17:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:18:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:18:55 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:18:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:18:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:19:22 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:19:27 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:19:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:19:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:19:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:20:05 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:20:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:20:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:21:32 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:21:36 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:21:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:21:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:21:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:35:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:35:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:40 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:45:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:47:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:47:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:28 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:47 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:48:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:00 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:14 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:19 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-10-29 22:49:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:16:41 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:17:16 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:17:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:17:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:17:37 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:18:25 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:18:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:18:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:18:54 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:18:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:18:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:40 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:50 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:19:51 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:29:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:29:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:29:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:29:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:30:23 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:30:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:30:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:30:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:34:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:34:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:34:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:34:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:34:25 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:36:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:36:56 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:10 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:10 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:37:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:47:49 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:47:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:47:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:47:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:03 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:13 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:20 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:20 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:24 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:35 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:41 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:48:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:52:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:53:59 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:54:11 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:54:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 13:54:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:49:01 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:49:11 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:49:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:49:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:51:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:57:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:58:01 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:58:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 14:58:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:31 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 2
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:38 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:46 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:46 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:03:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:04:06 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:04:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:04:12 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:06:41 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:06:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:06:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:06:49 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:07:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:07:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:16:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:22:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:22:47 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:22:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:22:53 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:25:01 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:25:13 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:25:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:25:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:39:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:39:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:39:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:39:18 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:39:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:39:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:40:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:40:29 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:40:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:40:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:40:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:40:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:41:01 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:41:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:41:02 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:41:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:42:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:16 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:31 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:35 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 15:44:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:05 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:11 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:14 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:40 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:40 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:01:41 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:02:15 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761700951.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1762704135.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1762704135.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-11-09 16:02:22 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761700951.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1762704142.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1762704142.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-11-09 16:02:28 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761700951.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1762704148.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1762704148.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-11-09 16:02:44 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761700951.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1762704174.png
+=== 2025-11-09 16:02:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1762704174.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-11-09 16:03:00 ===
+REQUEST_METHOD: POST
+POST action: upload_foto
+FILES: SIM - user_1_1761700951.png
+SESSION user_id: 3
+
+>>> PROCESSANDO UPLOAD <<<
+Upload dir: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/
+Tipo: image/png, Tamanho: 7537
+Salvando como: G:\usbwebserver_v8.6.5\root\simulaetec\app\controllers/../../public/assets/imgs/usuarios/user_3_1762704180.png
+Arquivo movido com sucesso
+Banco atualizado com sucesso
+URL: http://localhost/simulaetec/public/assets/imgs/usuarios/user_3_1762704180.png
+>>> UPLOAD SUCESSO <<<
+
+=== 2025-11-09 16:03:00 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:10 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:15 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:30 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:36 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:03:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:16 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:21 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-09 16:04:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:37:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:37:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:37:33 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:38:54 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:38:54 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:38:55 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:17 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 3
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:19 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:30 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:31 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:34 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:34 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:39:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:40:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-10 01:40:08 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:37:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:40:01 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:55:49 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:55:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:56:02 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:56:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:56:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:56:06 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:59:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:59:45 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 20:59:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:06:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:06:23 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:06:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:10:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:10:50 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:10:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:11:11 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:11:47 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:11:49 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:12:58 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:13:30 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:15:27 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:17:43 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:18:56 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:19:12 ===
+REQUEST_METHOD: POST
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:19:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:19:18 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:26:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: 1
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:26:39 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:26:41 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:26:44 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 21:27:07 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:14:26 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:35:42 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:35:48 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:35:52 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:36:57 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:37:01 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+
+=== 2025-11-12 22:37:03 ===
+REQUEST_METHOD: GET
+POST action: NENHUM
+FILES: NÃO
+SESSION user_id: NÃO LOGADO
+
+>>> CONTINUANDO PÁGINA NORMAL <<<
+

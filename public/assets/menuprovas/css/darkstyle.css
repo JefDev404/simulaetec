@@ -109,7 +109,9 @@ body {
 
 
 .prova-list {
-    margin: 200px;
+    position: absolute;
+    top: 100px;
+    right: 250px;
     background-color: #3a3a3a;
     border-radius: 8px;
     padding: 0;  /* Removemos o padding geral */
